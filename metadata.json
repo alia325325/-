@@ -1,0 +1,8 @@
+{
+  "name": "Remix نظام الجداول المدرسية المتكامل",
+  "description": "نظام ذكي وشامل لتوليد وإدارة الجداول المدرسية الأسبوعية تلقائياً دون تعارضات مع مركز تصدير وطباعة احترافي بأحجام A2 و A4",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

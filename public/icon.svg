@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="100" fill="url(#grad)" />
+  <!-- Timetable Grid Frame -->
+  <rect x="76" y="96" width="360" height="320" rx="24" fill="#ffffff" opacity="0.95" />
+  <!-- Grid Header -->
+  <rect x="76" y="96" width="360" height="70" rx="24" fill="#2563eb" />
+  <rect x="76" y="142" width="360" height="24" fill="#2563eb" />
+  <!-- Header Columns -->
+  <rect x="110" y="118" width="45" height="26" rx="6" fill="#ffffff" opacity="0.9" />
+  <rect x="175" y="118" width="45" height="26" rx="6" fill="#ffffff" opacity="0.9" />
+  <rect x="240" y="118" width="45" height="26" rx="6" fill="#ffffff" opacity="0.9" />
+  <rect x="305" y="118" width="45" height="26" rx="6" fill="#ffffff" opacity="0.9" />
+  <rect x="370" y="118" width="45" height="26" rx="6" fill="#ffffff" opacity="0.9" />
+  
+  <!-- Row 1 -->
+  <rect x="100" y="185" width="60" height="50" rx="10" fill="#dbeafe" stroke="#93c5fd" stroke-width="2" />
+  <rect x="170" y="185" width="60" height="50" rx="10" fill="#d1fae5" stroke="#6ee7b7" stroke-width="2" />
+  <rect x="240" y="185" width="60" height="50" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="2" />
+  <rect x="310" y="185" width="60" height="50" rx="10" fill="#ede9fe" stroke="#c4b5fd" stroke-width="2" />
+  <circle cx="395" cy="210" r="14" fill="#10b981" />
+  <path d="M389 210 l4 4 l8 -8" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round" />
+
+  <!-- Row 2 -->
+  <rect x="100" y="250" width="60" height="50" rx="10" fill="#ede9fe" stroke="#c4b5fd" stroke-width="2" />
+  <rect x="170" y="250" width="60" height="50" rx="10" fill="#dbeafe" stroke="#93c5fd" stroke-width="2" />
+  <rect x="240" y="250" width="60" height="50" rx="10" fill="#fee2e2" stroke="#fca5a5" stroke-width="2" />
+  <rect x="310" y="250" width="60" height="50" rx="10" fill="#d1fae5" stroke="#6ee7b7" stroke-width="2" />
+  <circle cx="395" cy="275" r="14" fill="#10b981" />
+  <path d="M389 275 l4 4 l8 -8" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round" />
+
+  <!-- Row 3 -->
+  <rect x="100" y="315" width="60" height="50" rx="10" fill="#fef3c7" stroke="#fcd34d" stroke-width="2" />
+  <rect x="170" y="315" width="60" height="50" rx="10" fill="#ede9fe" stroke="#c4b5fd" stroke-width="2" />
+  <rect x="240" y="315" width="60" height="50" rx="10" fill="#dbeafe" stroke="#93c5fd" stroke-width="2" />
+  <rect x="310" y="315" width="60" height="50" rx="10" fill="#ffedd5" stroke="#fdba74" stroke-width="2" />
+  <circle cx="395" cy="340" r="14" fill="#10b981" />
+  <path d="M389 340 l4 4 l8 -8" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round" />
+
+  <!-- Sparkle / Star in corner -->
+  <polygon points="410,65 418,85 438,90 420,105 425,125 407,112 390,123 397,103 380,88 400,85" fill="url(#gold)" />
+</svg>
